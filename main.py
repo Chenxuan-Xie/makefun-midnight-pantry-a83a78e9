@@ -21,5 +21,6 @@ def main() -> None:
         f.write(ENTRY)
 
 
+# Entry point: write the final recipe card exactly as judged.
 if __name__ == "__main__":
     main()
